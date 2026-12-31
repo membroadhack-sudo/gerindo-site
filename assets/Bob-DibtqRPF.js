@@ -1,1 +1,0 @@
-import{q as e,t}from"./utils-DLWw4kZ9.js";var n=e();function r({src:e,size:r,tilt:i=0,label:a=``,className:o,eager:s=!1}){let c={"--tilt":`${i}deg`};return(0,n.jsx)(`img`,{src:e,alt:a,width:r,height:r,loading:s?`eager`:`lazy`,fetchPriority:s?`high`:`auto`,style:c,className:t(`animate-bob pointer-events-none select-none object-contain`,o)})}export{r as t};
