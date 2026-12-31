@@ -1,0 +1,1 @@
+import{X as e,it as t}from"./wallet-1cGZWP5h.js";var n=t();function r({src:t,size:r,tilt:i=0,label:a=``,className:o,eager:s=!1}){let c={"--tilt":`${i}deg`};return(0,n.jsx)(`img`,{src:t,alt:a,width:r,height:r,loading:s?`eager`:`lazy`,fetchPriority:s?`high`:`auto`,style:c,className:e(`animate-bob pointer-events-none select-none object-contain`,o)})}export{r as t};
